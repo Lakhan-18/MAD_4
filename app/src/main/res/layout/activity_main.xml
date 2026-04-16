@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MAD_5: Buttons &amp; Gestures"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btnClick"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Simple Click"
+        android:layout_marginBottom="10dp"/>
+
+    <Button
+        android:id="@+id/btnLongPress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Long Press Me"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gesture Testing Area Below:"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/gestureArea"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:background="#EEEEEE"
+        android:gravity="center"
+        android:text="Double Tap or Swipe Here"
+        android:textSize="16sp"
+        android:padding="10dp" />
+
+</LinearLayout>
